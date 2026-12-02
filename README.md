@@ -169,11 +169,11 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
-- **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-01
+- **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-02
 
   Desktop app (Python, PySide6, OpenCV) reporting forensic indications of copy-move and splicing in digital images. Image-processing course project; an indication tool, not a forgery verdict.
 
-- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-01
+- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-02
 
   Full-stack VinFast EV commerce monorepo: Next.js storefront, NestJS/Prisma backend, payments, inventory, test-drive booking, AI-assisted shopping chatbot, admin operations console, and live…
 
@@ -194,9 +194,9 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
-| [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-01 |
-| [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-01 |
-| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-01 |
+| [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-02 |
+| [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-02 |
+| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-02 |
 | [ForgeBase](https://github.com/JasonTM17/ForgeBase) | Python | 2026-11-30 |
 | [LeetRank](https://github.com/JasonTM17/Leetrank_Project) | TypeScript | 2026-11-30 |
 | [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-11-29 |
