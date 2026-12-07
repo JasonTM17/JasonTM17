@@ -169,6 +169,10 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
+- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-07
+
+  Open-source engineering practice and assessment platform: Algorithm Arena, SQL Lab, System Design Crash Lab, and Design Pattern Studio.
+
 - **[Grid Based Sociology](https://github.com/JasonTM17/Grid_Based_Sociology)** · Jupyter Notebook · 2026-12-07
 
   Machine Learning course project - STING grid-based clustering on Vietnam PAPI data 2011-2024 (Topic 6, Sociology-History). From-scratch STING, k-means/DBSCAN baselines, 2024 out-of-sample prediction.
@@ -185,15 +189,12 @@ Explore **58 public projects** across product engineering, mobile development, a
 
   Full-stack VinFast EV commerce monorepo: Next.js storefront, NestJS/Prisma backend, payments, inventory, test-drive booking, AI-assisted shopping chatbot, admin operations console, and live…
 
-- **[FoodFlow](https://github.com/JasonTM17/FoodDelivery_App)** · TypeScript · 2026-12-03
-
-  FoodFlow delivery demo: NestJS API, four Next.js web roles, Flutter apps, PostgreSQL/PostGIS, Redis/BullMQ and Supabase Realtime. Production screenshots and walkthroughs.
-
 <details>
   <summary><strong>Browse All 58 Projects</strong></summary>
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
+| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-07 |
 | [Grid Based Sociology](https://github.com/JasonTM17/Grid_Based_Sociology) | Jupyter Notebook | 2026-12-07 |
 | [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-07 |
 | [LeetRank](https://github.com/JasonTM17/Leetrank_Project) | TypeScript | 2026-12-07 |
@@ -202,7 +203,6 @@ Explore **58 public projects** across product engineering, mobile development, a
 | [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-05 |
 | [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-03 |
 | [ForgeBase](https://github.com/JasonTM17/ForgeBase) | Python | 2026-11-30 |
-| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-11-29 |
 | [All In One Holiday](https://github.com/JasonTM17/All-In-One-Holiday) | TypeScript | 2026-11-28 |
 | [CampusCore Ecosystem](https://github.com/JasonTM17/CampusCore_Ecosystem) | Java | 2026-11-24 |
 | [JobHunter](https://github.com/JasonTM17/JobHunter_SpringBoot_RestfulAPI_React) | TypeScript | 2026-11-24 |
