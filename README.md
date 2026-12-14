@@ -156,7 +156,7 @@ A closer look at the repositories I currently pin on my GitHub profile.
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/pinned/project-06-dark-mobile.svg" />
       <source media="(max-width: 600px)" srcset="./assets/pinned/project-06-light-mobile.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="./assets/pinned/project-06-dark.svg" />
-      <img src="./assets/pinned/project-06-light.svg" width="100%" alt="JasonTM17/Nexachat_AppJ. Real-time Android messenger (Java 21 LTS, Material 3 XML Views) &amp; Spring Boot 3 / PostgreSQL backend: 1-1 and group chat over STOMP/WebSocket, media sharing, 1-1 voice calls, bilingual Vi/En UI, and AI catch-up summaries. Main language: Java." />
+      <img src="./assets/pinned/project-06-light.svg" width="100%" alt="JasonTM17/Nexachat_AppJ. Self-hosted real-time messaging &amp; social platform: Java 21 Android app (Material 3), Web Social/Messenger SPA, Electron Desktop, React Admin Console &amp; Spring Boot 3 / PostgreSQL backend with STOMP/WebSocket, WebRTC voice/video calls, and consent-gated AI. Main language: Java." />
     </picture>
   </a>
 </p>
@@ -171,7 +171,7 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 - **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-14
 
-  Full-stack VinFast EV commerce monorepo: Next.js storefront, NestJS/Prisma backend, payments, inventory, test-drive booking, AI-assisted shopping chatbot, admin operations console, and live…
+  Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
 
 - **[Grid Based Sociology](https://github.com/JasonTM17/Grid_Based_Sociology)** · Jupyter Notebook · 2026-12-13
 
