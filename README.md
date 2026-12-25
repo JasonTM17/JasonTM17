@@ -169,9 +169,13 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
-- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-24
+- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-25
 
   Open-source engineering practice and assessment platform: Algorithm Arena, SQL Lab, System Design Crash Lab, and Design Pattern Studio.
+
+- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-25
+
+  Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
 
 - **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-22
 
@@ -180,10 +184,6 @@ Explore **58 public projects** across product engineering, mobile development, a
 - **[LeetRank](https://github.com/JasonTM17/Leetrank_Project)** · TypeScript · 2026-12-21
 
   A competitive programming platform for practicing algorithms and data structures. Built with Next.js 16, React 19, Go judge service, and Docker.
-
-- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-21
-
-  Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
 
 - **[FoodFlow](https://github.com/JasonTM17/FoodDelivery_App)** · TypeScript · 2026-12-17
 
@@ -194,11 +194,11 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
-| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-24 |
-| [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-24 |
+| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-25 |
+| [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-25 |
+| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-25 |
 | [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-22 |
 | [LeetRank](https://github.com/JasonTM17/Leetrank_Project) | TypeScript | 2026-12-21 |
-| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-21 |
 | [HealthCare Project](https://github.com/JasonTM17/HealthCare_Project) | JavaScript | 2026-12-20 |
 | [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-17 |
 | [Grid Based Sociology](https://github.com/JasonTM17/Grid_Based_Sociology) | Jupyter Notebook | 2026-12-17 |
