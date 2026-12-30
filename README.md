@@ -169,17 +169,17 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
-- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-29
+- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-30
 
   Open-source engineering practice and assessment platform: Algorithm Arena, SQL Lab, System Design Crash Lab, and Design Pattern Studio.
+
+- **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-30
+
+  Ứng dụng desktop phân tích dấu hiệu chỉnh sửa ảnh và video bằng Python, PySide6, OpenCV và ONNX Runtime.
 
 - **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-29
 
   Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
-
-- **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-22
-
-  Desktop app (Python, PySide6, OpenCV) reporting forensic indications of copy-move and splicing in digital images. Image-processing course project; an indication tool, not a forgery verdict.
 
 - **[LeetRank](https://github.com/JasonTM17/Leetrank_Project)** · TypeScript · 2026-12-21
 
@@ -194,10 +194,10 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
-| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-29 |
+| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-30 |
+| [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-30 |
 | [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-29 |
 | [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-28 |
-| [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-22 |
 | [LeetRank](https://github.com/JasonTM17/Leetrank_Project) | TypeScript | 2026-12-21 |
 | [HealthCare Project](https://github.com/JasonTM17/HealthCare_Project) | JavaScript | 2026-12-20 |
 | [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-17 |
