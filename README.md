@@ -169,9 +169,17 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
-- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-30
+- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-31
 
   Open-source engineering practice and assessment platform: Algorithm Arena, SQL Lab, System Design Crash Lab, and Design Pattern Studio.
+
+- **[FoodFlow](https://github.com/JasonTM17/FoodDelivery_App)** · TypeScript · 2026-12-31
+
+  FoodFlow delivery demo: NestJS API, four Next.js web roles, Flutter apps, PostgreSQL/PostGIS, Redis/BullMQ and Supabase Realtime. Production screenshots and walkthroughs.
+
+- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-31
+
+  Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
 
 - **[ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics)** · Python · 2026-12-30
 
@@ -181,26 +189,18 @@ Explore **58 public projects** across product engineering, mobile development, a
 
   A competitive programming platform for practicing algorithms and data structures. Built with Next.js 16, React 19, Go judge service, and Docker.
 
-- **[VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS)** · TypeScript · 2026-12-30
-
-  Nền tảng thương mại điện tử xe điện hoàn chỉnh — storefront 3D, đặt cọc/thanh toán/hoàn tiền end-to-end, cổng bán hàng, admin finance insights, trợ lý AI RAG 3 vai trò · NestJS 11 + Next.js 16 +…
-
-- **[FoodFlow](https://github.com/JasonTM17/FoodDelivery_App)** · TypeScript · 2026-12-17
-
-  FoodFlow delivery demo: NestJS API, four Next.js web roles, Flutter apps, PostgreSQL/PostGIS, Redis/BullMQ and Supabase Realtime. Production screenshots and walkthroughs.
-
 <details>
   <summary><strong>Browse All 58 Projects</strong></summary>
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
-| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-30 |
+| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-31 |
+| [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-31 |
+| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-31 |
 | [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-30 |
 | [LeetRank](https://github.com/JasonTM17/Leetrank_Project) | TypeScript | 2026-12-30 |
 | [Nexachat AppJ](https://github.com/JasonTM17/Nexachat_AppJ) | Java | 2026-12-30 |
-| [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-30 |
 | [HealthCare Project](https://github.com/JasonTM17/HealthCare_Project) | JavaScript | 2026-12-20 |
-| [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-17 |
 | [Grid Based Sociology](https://github.com/JasonTM17/Grid_Based_Sociology) | Jupyter Notebook | 2026-12-17 |
 | [ForgeBase](https://github.com/JasonTM17/ForgeBase) | Python | 2026-11-30 |
 | [All In One Holiday](https://github.com/JasonTM17/All-In-One-Holiday) | TypeScript | 2026-11-28 |
