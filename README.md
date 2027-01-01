@@ -169,7 +169,7 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 ### Recently Updated
 
-- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2026-12-31
+- **[CodeNavi](https://github.com/JasonTM17/CodeNavi)** · JavaScript · 2027-01-01
 
   Open-source engineering practice and assessment platform: Algorithm Arena, SQL Lab, System Design Crash Lab, and Design Pattern Studio.
 
@@ -194,7 +194,7 @@ Explore **58 public projects** across product engineering, mobile development, a
 
 | Project | Technology / Status | Updated |
 | --- | --- | --- |
-| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2026-12-31 |
+| [CodeNavi](https://github.com/JasonTM17/CodeNavi) | JavaScript | 2027-01-01 |
 | [FoodFlow](https://github.com/JasonTM17/FoodDelivery_App) | TypeScript | 2026-12-31 |
 | [VinCar EcommerceJSTS](https://github.com/JasonTM17/VinCar_EcommerceJSTS) | TypeScript | 2026-12-31 |
 | [ImageGuard Forensics](https://github.com/JasonTM17/ImageGuard-Forensics) | Python | 2026-12-30 |
